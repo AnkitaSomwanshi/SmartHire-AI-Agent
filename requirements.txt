@@ -1,0 +1,2 @@
+# Python dependencies for SmartHire AI Mock Interview Agent
+requests>=2.31.0,<3.0.0
